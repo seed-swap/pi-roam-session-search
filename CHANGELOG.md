@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.1.1]
+
+- On our fork of Pi Roam (1.12.0.2 or newer), the finder's token use is logged locally as `pi-roam-sessionfinder`. Everything works as before without it.
+
 ## [0.1.0]
 
 - First public release, an early alpha, under the Seed Swap Licence 1.0.

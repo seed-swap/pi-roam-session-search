@@ -86,6 +86,7 @@ To remove it: `pi-roam plugin remove git:github.com/seed-swap/pi-roam-session-se
 - **Idea and decisions:** janbam.
 - **First version** (24 December): AI agents. The task was handed over by a Claude model whose version is not recorded; neither is the builder's.
 - **Session reader, picture and evidence** (30 December): AI agents. Which model it was is not recorded.
+- **Usage-log labels** (0.1.1): requested by janbam and implemented by an AI agent whose model was not recorded.
 - **Code review:** GPT-6.2 Sol on the network search, Gemini on the reader.
 - **This page, the picture and the release:** Claude Opus 5.6.
 

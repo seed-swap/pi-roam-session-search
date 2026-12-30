@@ -7,11 +7,17 @@ const MODEL = "deepseek-v4.1-flash";
 /** OpenCode documents this exact Go Chat Completions endpoint for the requested model. */
 const ENDPOINT = "https://opencode.ai/inference/go/openai/v1/chat/completions";
 
+/**
+ * Names the finder's requests in Pi Roam's local usage log. Only our fork of Pi Roam (1.12.0.2 on) keeps that log; any
+ * other ignores the label. A value of its own, since the types of those would refuse it written into the call.
+ */
+const LOGGED = { usageLabel: "pi-roam-sessionfinder" };
+
 /** Bind the approved credential and a routing ID for one Finder thread. No ambient account is selected. */
 export async function openCodeInfer(apiKey: string, finderThread: string): Promise<Infer> {
 	const provider = await loadProvider("opencode-go");
 	if (provider === undefined) throw new Error("This Roam build does not provide OpenCode Go");
-	const models = createModels();
+	const models = createModels(LOGGED);
 	models.setProvider(provider);
 	const model = models.getModel(provider.id, MODEL);
 	if (model === undefined || model.api !== "openai-completions")
