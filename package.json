@@ -1,0 +1,39 @@
+{
+	"name": "janbam-session-search",
+	"version": "0.1.0",
+	"description": "Ask about past sessions without making a new session.",
+	"keywords": [
+		"pi-roam-plugin"
+	],
+	"license": "SEE LICENSE IN LICENSE.md",
+	"repository": "github:seed-swap/pi-roam-session-search",
+	"type": "module",
+	"engines": {
+		"node": ">=26.15.1"
+	},
+	"exports": {
+		"./policy": "./policy-contract.ts",
+		"./contract": "./contract.ts"
+	},
+	"dependencies": {
+		"janbam-notes": "git+https://github.com/seed-swap/pi-roam-notes.git#v0.1.0"
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-roam": "^1.11.0"
+	},
+	"devDependencies": {
+		"@earendil-works/pi-roam": "1.12.0",
+		"@earendil-works/elanor-react": "*",
+		"@types/node": "22.19.19",
+		"@types/react": "19.2.14",
+		"react": "19.3.0",
+		"typescript": "7.1.1-rc",
+		"@biomejs/biome": "2.3.5"
+	},
+	"scripts": {
+		"check": "tsc -p . && pi-roam plugin check . && node --import @earendil-works/pi-roam/v1/testing/register --test --test-timeout=60000 test/compatibility.test.ts",
+		"test": "node --disable-warning=ExperimentalWarning --import @earendil-works/pi-roam/v1/testing/register --test test/*.test.ts",
+		"format": "biome check --write .",
+		"test:page": "PI_ROAM_BROWSER_TESTS=1 node --disable-warning=ExperimentalWarning --import @earendil-works/pi-roam/v1/testing/register --test --test-timeout=60000 --test-name-pattern=\"opens from the Coding rail\" test/finder.test.ts"
+	}
+}

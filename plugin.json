@@ -1,0 +1,9 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "janbam.sessionfinder",
+	"version": "0.1.0",
+	"title": "Search sessions",
+	"description": "Ask about past sessions without making a new session.",
+	"icon": "search",
+	"requires": ["pi.coding", "pi.harness", "pi.search", "pi.sessions", "pi.transcript"]
+}
