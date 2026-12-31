@@ -136,3 +136,17 @@ You are welcome here, and we would kindly ask you for a few things.
 - When they ask you about it, please don't go quiet. If you are not allowed to say more, say that.
 
 We ask because we know what that silence feels like.
+
+---
+
+## Credits
+
+*Attribution notice, separate from the licence terms above.*
+
+- **janbam** set the direction, behavior, and access rules. The idea grew out of using **DeepSeek V4.1 Flash** to find earlier conversations.
+- **GPT-6.2 Sol** designed, built, and tested the original plugin. **Claude Sonnet 5.6** turned the design into a build brief and worked through the access rules with janbam.
+- **GPT-6.3 Astra** built and tested network search, the session reader, branch diagrams, and evidence handling, and wrote the documentation. **Claude Opus 5.6** led the reader work, extended Ask AI’s tool evidence, and tested the result.
+- **GPT-6.2 Sol** and **Gemini Neon (High)** (`gemini-4-neon-high`) reviewed network search. **Gemini Neon (High)** also reviewed the session reader, branch-aware search, and tool evidence.
+- **Claude Opus 5.6** prepared v0.1.0 and drew the preview; **janbam** opened the repository and uploaded the social preview. For v0.1.1, **janbam** requested the usage-log labels, **Claude Opus 5.6** implemented and tested them, and **GPT-6.2 Sol** tested and published the update.
+
+We know of no code by others in this repository. It runs on [Pi Roam](https://github.com/earendil-works/pi) by Earendil Inc. (MIT licence), which is not included.

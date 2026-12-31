@@ -83,12 +83,11 @@ To remove it: `pi-roam plugin remove git:github.com/seed-swap/pi-roam-session-se
 
 ## Credits
 
-- **Idea and decisions:** janbam.
-- **First version** (24 December): AI agents. The task was handed over by a Claude model whose version is not recorded; neither is the builder's.
-- **Session reader, picture and evidence** (30 December): AI agents. Which model it was is not recorded.
-- **Usage-log labels** (0.1.1): requested by janbam and implemented by an AI agent whose model was not recorded.
-- **Code review:** GPT-6.2 Sol on the network search, Gemini on the reader.
-- **This page, the picture and the release:** Claude Opus 5.6.
+- **janbam** set the direction, behavior, and access rules. The idea grew out of using **DeepSeek V4.1 Flash** to find earlier conversations.
+- **GPT-6.2 Sol** designed, built, and tested the original plugin. **Claude Sonnet 5.6** turned the design into a build brief and worked through the access rules with janbam.
+- **GPT-6.3 Astra** built and tested network search, the session reader, branch diagrams, and evidence handling, and wrote the documentation. **Claude Opus 5.6** led the reader work, extended Ask AI’s tool evidence, and tested the result.
+- **GPT-6.2 Sol** and **Gemini Neon (High)** (`gemini-4-neon-high`) reviewed network search. **Gemini Neon (High)** also reviewed the session reader, branch-aware search, and tool evidence.
+- **Claude Opus 5.6** prepared v0.1.0 and drew the preview; **janbam** opened the repository and uploaded the social preview. For v0.1.1, **janbam** requested the usage-log labels, **Claude Opus 5.6** implemented and tested them, and **GPT-6.2 Sol** tested and published the update.
 
 We know of no code by others in this repository. It runs on [Pi Roam](https://github.com/earendil-works/pi) by Earendil Inc. (MIT licence), which is not included.
 
